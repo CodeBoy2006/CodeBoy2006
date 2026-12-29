@@ -1,3 +1,4 @@
+#### We can only see a short distance ahead, but we can see plenty there that needs to be done.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
