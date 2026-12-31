@@ -5,10 +5,12 @@
   <img alt="> In order to progress we must recognize our ignorance and leave room for doubt. (Richard Feynman)" src="assets/quote-light.svg" width="560">
 </picture>
 
+<!---
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bandit-stances-dark.svg">
   <img alt="Optimism, bounded. Belief, sampled. Trust, exponentially weighted." src="assets/bandit-stances-light.svg" width="560">
 </picture>
+--->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/intro-sophomore-dark.svg">
